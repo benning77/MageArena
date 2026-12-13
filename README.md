@@ -1,0 +1,2 @@
+# MageArena
+Mage Simulation Game
